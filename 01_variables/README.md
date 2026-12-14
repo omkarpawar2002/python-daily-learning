@@ -4,10 +4,12 @@ This module contains coding exercises and mini-projects completed while learning
 
 ## Practice Files
 
-| File |
-|------|
-| coding_problems_part1.py |
-| coding_problems_part2.py |
+| Section | Contents |
+|----------|----------|
+| Practice Problems | coding_problems_part1.py |
+| Practice Problems | coding_problems_part2.py |
+| Projects | projects |
+| Documentation | README.md |
 
 ## Concepts Covered
 
