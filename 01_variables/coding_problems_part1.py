@@ -35,7 +35,7 @@ print(type(person_name))
 student_roll_number = 101
 print(type(student_roll_number))
 
-# 7. Create variables name, age, and height. Use type() on all three.
+# 7. Create variables name, age, and city. Use type() on all three.
 name = "Krishna"
 age = 25
 city = "Pune"
